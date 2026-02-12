@@ -1,0 +1,5 @@
+{
+  "name": "AFTRAL Kiosk Interactive",
+  "description": "Une interface tactile verticale immersive pour les centres de formation AFTRAL, permettant aux visiteurs de consulter le catalogue, l'agenda et les informations pratiques.",
+  "requestFramePermissions": []
+}
